@@ -1,6 +1,9 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended"],
+  "recreateWhen": "never",
+  "vulnerabilityAlerts": { "enabled": false },
+  "osvVulnerabilityAlerts": false,
   "baseBranchPatterns": [
     "$default",
     "beta",
@@ -22,6 +25,11 @@
     "enabled": true
   },
   "packageRules": [
+    {
+      "description": "Major updates open only after a Dependency Dashboard approval",
+      "matchUpdateTypes": ["major"],
+      "dependencyDashboardApproval": true
+    },
     {
       "description": "Group non-major docker updates",
       "matchManagers": ["dockerfile", "docker-compose"],
