@@ -16,5 +16,35 @@
     "/^maintenance\\//",
     "/^stable\\//",
     "/^feature\\//"
+  ],
+  "packageRules": [
+    {
+      "description": "Branch v3.22 builds Alpine 3.22 - never migrate it to another Alpine release",
+      "matchBaseBranches": ["v3.22"],
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["alpine"],
+      "allowedVersions": "/^3\\.22/"
+    },
+    {
+      "description": "Branch v3.23 builds Alpine 3.23 - never migrate it to another Alpine release",
+      "matchBaseBranches": ["v3.23"],
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["alpine"],
+      "allowedVersions": "/^3\\.23/"
+    },
+    {
+      "description": "Branch v3.24 builds Alpine 3.24 - never migrate it to another Alpine release",
+      "matchBaseBranches": ["v3.24"],
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["alpine"],
+      "allowedVersions": "/^3\\.24/"
+    },
+    {
+      "description": "Branch v3.25 builds Alpine 3.25 - never migrate it to another Alpine release",
+      "matchBaseBranches": ["v3.25"],
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["alpine"],
+      "allowedVersions": "/^3\\.25/"
+    }
   ]
 }
