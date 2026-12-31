@@ -11,16 +11,19 @@ Optimized Alpine Linux Docker image with custom mirror configuration and securit
 ## 🚀 Quick Start
 
 ### Docker Hub
+
 ```bash
 docker pull alexanderwagnerdev/alpine:latest
 ```
 
 ### GitHub Container Registry
+
 ```bash
 docker pull ghcr.io/alexanderwagnerdev/alpine-docker:latest
 ```
 
 ### Run
+
 ```bash
 docker run -it alexanderwagnerdev/alpine:latest
 ```
@@ -38,17 +41,20 @@ docker run -it alexanderwagnerdev/alpine:latest
 If you prefer to build the Docker image yourself:
 
 1. **Clone the repository**:
+
    ```bash
    git clone https://github.com/AlexanderWagnerDev/alpine-docker.git
    cd alpine-docker
    ```
 
 2. **Build the image**:
+
    ```bash
    docker build -t alpine-docker .
    ```
 
 3. **Run the container**:
+
    ```bash
    docker run -it alpine-docker
    ```
@@ -63,8 +69,10 @@ If you prefer to build the Docker image yourself:
 ## 🔗 Links
 
 - **Docker Hub:** [alexanderwagnerdev/alpine](https://hub.docker.com/r/alexanderwagnerdev/alpine)
-- **GitHub Container Registry:** [ghcr.io/alexanderwagnerdev/alpine-docker](https://github.com/AlexanderWagnerDev/alpine-docker/pkgs/container/alpine-docker)
-- **GitHub Repository:** [AlexanderWagnerDev/alpine-docker](https://github.com/AlexanderWagnerDev/alpine-docker)
+- **GitHub Container Registry:**
+  [ghcr.io/alexanderwagnerdev/alpine-docker](https://github.com/AlexanderWagnerDev/alpine-docker/pkgs/container/alpine-docker)
+- **GitHub Repository:**
+  [AlexanderWagnerDev/alpine-docker](https://github.com/AlexanderWagnerDev/alpine-docker)
 
 ## 📄 License
 
@@ -72,30 +80,33 @@ This project is open source and available under the GPL 3.0 License.
 
 ---
 
-# 🐳 Alpine Docker (Deutsch)
+## 🐳 Alpine Docker (Deutsch)
 
 Optimiertes Alpine Linux Docker-Image mit eigener Mirror-Konfiguration und Sicherheitsupdates.
 
 ---
 
-## 🚀 Schnellstart
+### 🚀 Schnellstart
 
-### Docker Hub
+#### Docker Hub
+
 ```bash
 docker pull alexanderwagnerdev/alpine:latest
 ```
 
-### GitHub Container Registry
+#### GitHub Container Registry
+
 ```bash
 docker pull ghcr.io/alexanderwagnerdev/alpine-docker:latest
 ```
 
-### Ausführen
+#### Ausführen
+
 ```bash
 docker run -it alexanderwagnerdev/alpine:latest
 ```
 
-## ✨ Features
+### ✨ Features
 
 - ⚡ Basiert auf aktuellem Alpine Linux
 - 🔄 Automatische Paket-Updates beim Build
@@ -103,39 +114,44 @@ docker run -it alexanderwagnerdev/alpine:latest
 - 🪶 Minimaler Speicherbedarf mit Cache-Bereinigung
 - 📦 Einsatzbereites Basis-Image für leichtgewichtige Container
 
-## 🔧 Selbst bauen
+### 🔧 Selbst bauen
 
 Falls du das Docker-Image selbst erstellen möchtest:
 
 1. **Repository klonen**:
+
    ```bash
    git clone https://github.com/AlexanderWagnerDev/alpine-docker.git
    cd alpine-docker
    ```
 
 2. **Image bauen**:
+
    ```bash
    docker build -t alpine-docker .
    ```
 
 3. **Container starten**:
+
    ```bash
    docker run -it alpine-docker
    ```
 
-## 📦 Inhalt
+### 📦 Inhalt
 
 - Aktuelles Alpine Linux Basis-Image
 - Aktualisierte System-Pakete
 - Eigene APK-Mirror-Konfiguration
 - Bereinigter Paket-Cache für minimale Größe
 
-## 🔗 Links
+### 🔗 Links
 
 - **Docker Hub:** [alexanderwagnerdev/alpine](https://hub.docker.com/r/alexanderwagnerdev/alpine)
-- **GitHub Container Registry:** [ghcr.io/alexanderwagnerdev/alpine-docker](https://github.com/AlexanderWagnerDev/alpine-docker/pkgs/container/alpine-docker)
-- **GitHub Repository:** [AlexanderWagnerDev/alpine-docker](https://github.com/AlexanderWagnerDev/alpine-docker)
+- **GitHub Container Registry:**
+  [ghcr.io/alexanderwagnerdev/alpine-docker](https://github.com/AlexanderWagnerDev/alpine-docker/pkgs/container/alpine-docker)
+- **GitHub Repository:**
+  [AlexanderWagnerDev/alpine-docker](https://github.com/AlexanderWagnerDev/alpine-docker)
 
-## 📄 Lizenz
+### 📄 Lizenz
 
 Dieses Projekt ist Open Source und unter der GPL 3.0-Lizenz verfügbar.
